@@ -1,4 +1,4 @@
-responsive designt:
+responsive design:
 
 argument: för mobil är superior
 
