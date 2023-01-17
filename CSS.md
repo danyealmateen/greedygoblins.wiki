@@ -1,4 +1,4 @@
-responsive design:
+We aimed for a responsive and modern design for the user. We will therefore fokus on updating and creating the necessary...
 
 argument: för mobil är superior
 
