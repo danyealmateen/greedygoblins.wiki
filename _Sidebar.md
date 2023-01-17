@@ -1,4 +1,4 @@
 # This is the sidebar
 ** Wiki **
 
-*[Home] (https://github.com/danyealmateen/greedygoblins.wiki)
+[Home] (https://github.com/danyealmateen/greedygoblins.wiki)
