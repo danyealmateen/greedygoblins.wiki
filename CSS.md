@@ -22,5 +22,11 @@ Figma is great for mockups because it allowed us to quickly iterate on our desig
 By creating the mockup with Figma it was easy, quick to iterate on designs, and produces realistic prototypes.
 
 ## Margins 
+
+We set the margin to auto since if you apply auto margins to a flex item, that item will automatically extend its specified margin to occupy the extra space in the flex container, depending on the direction in which the auto-margin is applied.
+
+
+
+
 Margins? Content? 
 Ex. vi försöker åstadkomma denna stylen så därför använder vi blablabla
