@@ -25,8 +25,8 @@ By creating the mockup with Figma it was easy, quick to iterate on designs, and 
 
 We set the margin to auto since if you apply auto margins to a flex item, that item will automatically extend its specified margin to occupy the extra space in the flex container, depending on the direction in which the auto-margin is applied.
 
+Then we set the margin to 0 because of browsers using different default stylesheets so we wanted to use a "reset stylesheet".
 
 
-
-Margins? Content? 
+## Content
 Ex. vi försöker åstadkomma denna stylen så därför använder vi blablabla
