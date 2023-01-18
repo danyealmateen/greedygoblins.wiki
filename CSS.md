@@ -29,4 +29,13 @@ Then we set the margin to 0 because of browsers using different default styleshe
 
 
 ## Content
-Ex. vi försöker åstadkomma denna stylen så därför använder vi blablabla
+
+We wanted to keep the overall design clean and easy to scan. For that we used plenty of white space and kept the most important information at the top of the page so that it is always visible and accessible to users. A clean design is easy to navigate, and users can find what they’re looking for more easily. In addition, clean websites should load quickly and are easy to use on mobile devices, because they are designed with simplicity. 
+
+In general, a clean website design means avoiding clutter and unnecessary additions. We achieved this by:
+
+* We stick to a limited color palette and used fonts that are easy to read
+* Avoided overloaded or confusing animations and graphics.
+* Sometimes, less is more, so keep your layout simple and easy to navigate and avoid overloaded or confusing animations and graphics.
+
+By following these rules, we hope we created a clean, minimalist website that is both easy to use and visually appealing.  
