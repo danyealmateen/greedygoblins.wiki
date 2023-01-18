@@ -6,19 +6,13 @@ erfergtr
 ## Generated from  Javascript
 
 
-let articleDiv = document.createElement("div");
-``
-articleDiv.setAttribute("id", "articleDiv");
+* let articleDiv = document.createElement("div");
 
-***
+* articleDiv.setAttribute("id", "articleDiv");
 
-let topArticleDiv = document.createElement("div");
+* let topArticleDiv = document.createElement("div");
 
-***
-
-topArticleDiv.setAttribute("id", "topArticleDiv");
-
-***
+* topArticleDiv.setAttribute("id", "topArticleDiv");
 
 
 
