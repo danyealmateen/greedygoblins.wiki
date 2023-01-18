@@ -7,9 +7,7 @@ erfergtr
 
 
 let articleDiv = document.createElement("div");
-
-***
-
+``
 articleDiv.setAttribute("id", "articleDiv");
 
 ***
