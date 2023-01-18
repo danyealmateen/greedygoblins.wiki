@@ -1,1 +1,2 @@
-This is the footer
+Greedy Goblins Ltd.
+
