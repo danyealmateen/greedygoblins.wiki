@@ -1,13 +1,27 @@
-Hur har vi strukturerat sidan?
+# The structure of our page
+
+erfergtr
 
 
 ## Generated from  Javascript
 
 
 let articleDiv = document.createElement("div");
+
+***
+
 articleDiv.setAttribute("id", "articleDiv");
+
+***
+
 let topArticleDiv = document.createElement("div");
+
+***
+
 topArticleDiv.setAttribute("id", "topArticleDiv");
+
+***
+
 
 
 
