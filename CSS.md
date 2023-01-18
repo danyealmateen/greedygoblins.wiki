@@ -15,5 +15,12 @@ We aimed for a responsive and modern design for the user. We will therefore foku
 The reason we choose to use flexbox is because we wanted to lay a collection of items out in one direction or another. As you lay out your items you want to control the dimensions of the items in that one dimension, or control the spacing between items. 
 
 
-Specifika mockups? Margins? Content? 
+## Specific Mockups
+
+Figma is great for mockups because it allowed us to quickly iterate on our designs. With Figma’s real-time collaboration feature, we could get feedback from each other in our team in real time, which speeded up the design process, altough sometimes it didn't work.
+
+By creating the mockup with Figma it was easy, quick to iterate on designs, and produces realistic prototypes.
+
+## Margins 
+Margins? Content? 
 Ex. vi försöker åstadkomma denna stylen så därför använder vi blablabla
