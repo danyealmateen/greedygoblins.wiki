@@ -4,7 +4,7 @@ We aimed for a responsive and modern design for the user. We will therefore foku
 
 
 
-## Arguments for choosing mobile version and that it is superior - mobile first: 
+## Arguments for choosing mobile version and why it is superior - mobile first: 
 
 1. Mobile internet usage has surpassed desktop usage in 2016.
 2. People have spent more and more time on the internet from mobile ends.
