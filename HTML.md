@@ -23,7 +23,7 @@ Some layout and tags were created from javascript when the newspapers and nespap
 ## External CSS
 When a browser reads a style sheet, it will format the HTML document according to the information in the style sheet. We choose to use external CSS because with an external style sheet, we could change the look of an entire website by changing three files that were conectited to each html-file. In that way we wouldn't destroy or interfere with each outers styling with the outers in the team.
 
-Each HTML page must include a reference to the external style sheet file inside the <link> element, inside the head section.
+Each HTML page must include a reference to the external style sheet file inside the <link> element, that we put inside the head section.
 
 _An inline style may be used to apply a unique style for a single element._
 
