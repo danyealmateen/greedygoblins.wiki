@@ -1,3 +1,4 @@
+# The Script
 
 ## The functions and the API
 We've written a function that retrieves data from a really crappy API from NewsAPI. The API cannot be hosted to a third party such as Netlify or Github pages because they have blocked that function. Some on Stack Overflow are speculating that one has to pay for the service...somehow.
