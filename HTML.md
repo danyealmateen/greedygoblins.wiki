@@ -1,4 +1,4 @@
-# The structure of our page
+# The Structure
 
 
 ## Navbar
