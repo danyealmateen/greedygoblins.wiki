@@ -4,7 +4,7 @@ erfergtr
 
 
 ## Navbar
-Usually a  webpage has a  big strip across the top with a big heading, logo, and perhaps a tagline. This usually stays the same from one webpage to another. We choose to use an <ul class="navbar"> and <li> with <a href="./html/contact.html">Contact</a></li>
+Usually a  webpage has a  big strip across the top with a big heading, logo, and perhaps a tagline. This usually stays the same from one webpage to another. We choose to use an <ul class="navbar"> and <li> with <a> for "contact" and "about". and three <button>. One for rendering All Newsletters, one for rendering Top Headlines and one for "Dark/ Light Mode.
 
 ## Generated from  Javascript
 Some layout and tags were created from javascript when the newspapers and nespapers headlines were rendered from the API.
