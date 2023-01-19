@@ -3,8 +3,11 @@
 erfergtr
 
 
-## Generated from  Javascript
+## Navbar
+Usually a  webpage has a  big strip across the top with a big heading, logo, and perhaps a tagline. This usually stays the same from one webpage to another. We choose to use an <ul class="navbar"> and <li> with <a href="./html/contact.html">Contact</a></li>
 
+## Generated from  Javascript
+Some layout and tags were created from javascript when the newspapers and nespapers headlines were rendered from the API.
 
 * let articleDiv = document.createElement("div");
 
