@@ -25,7 +25,4 @@ When a browser reads a style sheet, it will format the HTML document according t
 
 Each HTML page must include a reference to the external style sheet file inside the <link> element, that we put inside the head section.
 
-_An inline style may be used to apply a unique style for a single element._
-
-_To use inline styles, add the style attribute to the relevant element. The style attribute can contain any CSS property._
 
