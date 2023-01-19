@@ -1,4 +1,4 @@
-# The Front End
+# The Design
 
 We aimed for a responsive and modern design for the user. We therefore fokused on updating and creating the necessary UX that allows the front end to create the interface. In the navbar on the homepage we create a button called "Render All Newsletters" that will render alla newslatters and a button called "Render Top Headlines" that will render only the headlines.
 
