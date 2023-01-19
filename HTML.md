@@ -4,8 +4,7 @@
 ## Navbar
 Usually a  webpage has a  big strip across the top with a big heading, logo, and perhaps a tagline. This usually stays the same from one webpage to another. We choose to use an <ul class="navbar"> and links with </a> for "contact" and "about". and three <button>. One for rendering All Newsletters, one for rendering Top Headlines and one for "Dark/ Light Mode.
 
-
-Links to the site's main sections; usually represented by menu buttons, links, or tabs. Like the header, this content usually remains consistent from one webpage to another — having inconsistent navigation on your website will just lead to confused, frustrated users. Many web designers consider the navigation bar to be part of the header rather than an individual component, but that's not a requirement; in fact, some also argue that having the two separate is better for [accessibility](https://developer.mozilla.org/en-US/docs/Learn/Accessibility), as screen readers can read the two features better if they are separate.
+The content on th navbar remains consistent from one webpage to another — having inconsistent navigation on our website would otherwise just lead to confused, frustrated users. 
 
 ## Generated from  Javascript
 Some layout and tags were created from javascript when the newspapers and nespapers headlines were rendered from the API.
