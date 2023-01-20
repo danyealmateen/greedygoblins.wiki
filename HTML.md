@@ -6,6 +6,17 @@ Usually a  webpage has a  big strip across the top with a big heading, logo, and
 
 The content on th navbar remains consistent from one webpage to another — having inconsistent navigation on our website would otherwise just lead to confused, frustrated users. 
 
+```html
+<ul class="navbar">
+      <li><a href="index.html">Home</a></li>
+      <button id="renderArticles">Render All Newsletters</button>
+      <button id="renderTopHeadlines">Render Top Headlines</button>
+      <button id="buttonForMode">Dark/Light mode</button>
+      <li><a href="./html/contact.html">Contact</a></li>
+      <li><a href="./html/about.html">About</a></li>
+</ul>
+```
+
 ## Main Content
 A big area in the center will be generated when clicking either the button "Rendering All Newsletters" or the button "Rendering Top Headlines" that contains most of the content of a our webpage, for example,  the newsletters or top headlines you're reading.
 
