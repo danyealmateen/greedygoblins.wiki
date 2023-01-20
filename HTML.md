@@ -25,7 +25,9 @@ When a browser reads a style sheet, it will format the HTML document according t
 
 Each HTML page must include a reference to the external style sheet file inside the <link> element, that we put inside the head section.
 
-
+```html
+<link rel="stylesheet" href="CSS/style.css" />
+```
 ## Generated from  Javascript
 Some layout and tags were created from javascript when the newspapers and newspapers headlines were rendered from the API:
 
