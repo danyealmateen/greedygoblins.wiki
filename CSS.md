@@ -52,3 +52,22 @@ In general, a clean website design means avoiding clutter and unnecessary additi
 * Sometimes, less is more, so keep your layout simple and easy to navigate and avoid overloaded or confusing animations and graphics.
 
 By following these rules, we hope we created a clean, minimalist website that is both easy to use and visually appealing.  
+
+```css
+#renderArticles,
+#buttonForMode,
+#renderTopHeadlines {
+  border: 0;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid black;
+  margin: 15px;
+}
+
+#renderArticles:hover,
+#buttonForMode:hover,
+#renderTopHeadlines:hover {
+  background-color: white;
+  color: black;
+}
+```
