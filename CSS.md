@@ -34,7 +34,7 @@ Figma is great for mockups because it allowed us to quickly iterate on our desig
 
 By creating the mockup with Figma it was easy, quick to iterate on designs, and produces realistic prototypes.
 
-<img width="200" src="images/Figma-mobile-version.png"/>
+<img src="images/Figma-mobile-version.png"/>
 
 ## Margins 
 
