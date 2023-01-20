@@ -18,10 +18,13 @@ Each HTML page must include a reference to the external style sheet file inside 
 ## Generated from  Javascript
 Some layout and tags were created from javascript when the newspapers and newspapers headlines were rendered from the API:
 
-* let articleDiv = document.createElement("div");
+```javascript
+let articleDiv = document.createElement("div");
 
-* articleDiv.setAttribute("id", "articleDiv");
+articleDiv.setAttribute("id", "articleDiv");
 
-* let topArticleDiv = document.createElement("div");
+let topArticleDiv = document.createElement("div");
 
-* topArticleDiv.setAttribute("id", "topArticleDiv");
+topArticleDiv.setAttribute("id", "topArticleDiv");
+
+```
