@@ -10,6 +10,17 @@ We aimed for a responsive and modern design for the user. We therefore fokused o
 2. People have spent more and more time on the internet from mobile ends.
 3. Early in 2012, smartphone sales have overtaken PC sales.
 
+We used boostrap to fix the responsiveness:
+
+```html
+ <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css"
+      integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+      crossorigin="anonymous"
+    />
+```
+
 ## Why using flexbox?
 
 The reason we choose to use flexbox is because we wanted to lay a collection of items out in one direction or another. As you lay out your items you want to control the dimensions of the items in that one dimension, or control the spacing between items. 
