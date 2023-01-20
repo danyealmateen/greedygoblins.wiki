@@ -10,7 +10,7 @@ We aimed for a responsive and modern design for the user. We therefore fokused o
 2. People have spent more and more time on the internet from mobile ends.
 3. Early in 2012, smartphone sales have overtaken PC sales.
 
-We used boostrap to fix the responsiveness:
+We used boostrap in the html-file to fix the responsiveness:
 
 ```html
  <link
